@@ -1,4 +1,4 @@
-# DSA-Assingment
+# Data-Structure-Assignment
 Name: Ishwarya J S
 Application number: CDS/2025/1238
 Course: DSA
